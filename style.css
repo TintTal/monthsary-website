@@ -1,0 +1,35 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff5f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+.hidden{
+    display: none;
+}
+.envelope{
+    font-size: 120px;
+}
+button{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #ff7ea8;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+.letter{
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    width: 320px;
+    box-shadow: 0 10px 10px rgba(0,0,0,0.1);
+}
+.navigation{
+    margin-top: 20px;
+}

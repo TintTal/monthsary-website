@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Envelope Page-->
+     <div id="envelopePage">
+        <div class="envelope">
+            💌
+        </div>
+        <h1>Happy Monthsary ❤️</h1>
+        <p>I made something special for you!</p>
+        <button onclick="openLetter()">Open Letter</button>
+     </div>
+    <!-- Letter Page -->
+     <div id="letterPage" class="hidden">
+        <div class="letter">
+            <h2 id="letterTitle"></h2>
+            <p id="letterText"></p>
+        </div>
+        <div class="navigation">
+
+    <button id="prevBtn" onclick="previousLetter()">
+        Previous
+    </button>
+
+    <button id="nextBtn" onclick="nextLetter()">
+        Next
+    </button>
+
+</div>
+     </div>
+     <script src="script.js"></script>
+</body>
+</html>
